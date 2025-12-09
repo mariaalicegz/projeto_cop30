@@ -1,0 +1,247 @@
+body{
+    background-color: rgb(248, 248, 244);
+    padding-top: 80px; 
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+body.modo-noturno{
+  background-color: #1a1a1a;
+}
+
+header{
+    background-color:  rgb(107, 155, 139);
+    max-height: 80px;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 65px;
+    position: fixed; 
+    top: 0;          
+    left: 0;       
+    width: 100%;     
+    z-index: 100;  
+}
+
+header img{
+    max-width: 80px;
+    margin-left: 8%;
+    border-radius: 5px;
+    margin-top: 1%;
+}
+
+header h1{
+    font-size: 20px;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(231, 226, 224);
+    margin-left: 4%;
+}
+
+
+h1 {
+    text-align: center;
+    margin-top: 30px;
+    margin-bottom: 25px;
+    color: #2b4f63;
+    font-size: 32px;
+    font-weight: 600;
+}
+
+form {
+    width: 80%;
+    max-width: 450px;
+    background: #ffffff;
+    margin: 0 auto;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+form label {
+    font-weight: 600;
+    margin-bottom: 4px;
+    display: inline-block;
+}
+
+form input[type="text"],
+form input[type="email"],
+form select {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid #b9b9b9;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.2s;
+    margin-bottom: 15px;
+}
+
+form input:focus,
+form select:focus {
+    border-color: rgb(99, 150, 187);
+    box-shadow: 0 0 4px rgba(99,150,187,0.4);
+}
+
+/* checkboxes mais alinhados */
+form input[type="checkbox"] {
+    margin-right: 6px;
+    transform: scale(1.1);
+}
+
+form p {
+    margin-top: 10px;
+    font-weight: 600;
+}
+
+
+button[type="submit"] {
+    width: 100%;
+    padding: 12px 0;
+    background-color: rgb(99, 150, 187);
+    color: white;
+    font-size: 17px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.25s;
+}
+
+button[type="submit"]:hover {
+    background-color: rgb(82, 130, 165);
+}
+
+
+footer {
+  background-color:  rgb(107, 155, 139);
+  color: rgb(213, 213, 213); 
+  font-size: 20px; 
+  text-align: center; 
+  font-family: 'Comic Neue', cursive; 
+  margin-top: 50px; 
+  padding-top: 20px; 
+  padding-bottom: 20px; 
+  border-radius: 10px; 
+  box-shadow: 0 -5px 10px -5px rgba(48, 76, 96, 0.5); 
+}
+
+/*estilização do icone github*/
+
+.github {
+  margin-top: 10px; 
+  margin-bottom: 0;
+}
+
+.github img {
+ width: 100px;
+ max-width: 100%; 
+ height: auto; 
+ display: block; 
+ margin: 0 auto; 
+}
+
+
+
+
+
+
+body.modo-noturno {
+    background-color: #1a1a1a;
+    color: #dcdcdc;
+}
+
+/* HEADER */
+body.modo-noturno header {
+    background-color: #0f2d2a;
+}
+
+body.modo-noturno header h1,
+body.modo-noturno header a {
+    color: #e4e4e4;
+}
+
+body.modo-noturno header img {
+    filter: brightness(0.85);
+}
+
+/* TÍTULOS */
+body.modo-noturno h1 {
+    color: #c2e4ff;
+}
+
+/* FORMULÁRIO */
+body.modo-noturno form {
+    background: #2c2c2c;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.6);
+}
+
+body.modo-noturno form label {
+    color: #dcdcdc;
+}
+
+body.modo-noturno form input[type="text"],
+body.modo-noturno form input[type="email"],
+body.modo-noturno form select {
+    background: #1f1f1f;
+    color: #e1e1e1;
+    border: 1px solid #555;
+}
+
+body.modo-noturno form input:focus,
+body.modo-noturno form select:focus {
+    border-color: #7fc1ff;
+    box-shadow: 0 0 4px rgba(127,193,255,0.5);
+}
+
+/* CHECKBOXES */
+body.modo-noturno .checkbox-wrapper-46 .cbx span:first-child {
+    border-color: #b0b0b0;
+}
+
+body.modo-noturno .checkbox-wrapper-46 .cbx span:first-child:before {
+    background: #4a84ff;
+}
+
+body.modo-noturno .checkbox-wrapper-46 .inp-cbx:checked + .cbx span:first-child {
+    background: #4a84ff;
+    border-color: #4a84ff;
+}
+
+/* INPUTS ESTILO UIVERSE */
+body.modo-noturno .feed-form input {
+    background: #1f1f1f;
+    color: #e1e1e1;
+    border-color: #555;
+}
+
+body.modo-noturno select {
+    background: #1f1f1f;
+    color: #e1e1e1;
+    border-color: #555;
+}
+
+body.modo-noturno .button_submit {
+    background: #0d7a0d;
+    color: white;
+}
+
+/* BOTÃO SUBMIT */
+body.modo-noturno button[type="submit"] {
+    background-color: #1e4c69;
+}
+
+body.modo-noturno button[type="submit"]:hover {
+    background-color: #173a50;
+}
+
+/* FOOTER */
+body.modo-noturno footer {
+    background-color: #0f2d2a;
+    color: #d1d1d1;
+}
+
+body.modo-noturno .github img {
+    filter: brightness(0.75);
+}

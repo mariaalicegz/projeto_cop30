@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agenda</title>
+    <link rel="stylesheet" href="agenda.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="logo_cop30">
+   
+        <a href="index.html"> início </a>
+        <a href="agenda.html"> agenda </a>
+        <a href="palestrantes.html"> palestrantes </a>
+        <a href="cadastro.html"> cadastro </a>
+        <a href="recurso.html"> recurso </a>
+
+        <button class="modo_noturno" id="alternarModo">Modo Noturno</button>
+
+     </header>
+
+     <section>
+ <div class="homepage">
+
+     <h1>Agenda</h1>
+    <h2>Confira a baixo a programação da COP 30</h2>
+   
+<div class="btn-group" role="group" aria-label="Basic radio toggle button group">
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio1" autocomplete="off" checked>
+  <label class="btn btn-outline-primary" for="btnradio1">Mensal</label>
+
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio2" autocomplete="off">
+  <label class="btn btn-outline-primary" for="btnradio2">Trimestral</label>
+
+  <input type="radio" class="btn-check" name="btnradio" id="btnradio3" autocomplete="off">
+  <label class="btn btn-outline-primary" for="btnradio3">Semestral</label>
+</div>
+     </div> <!--fecha a div homepage-->
+
+     <div class="img_homepage">
+        <img src="img/agenda_img.png">
+     </div>
+
+     </section>
+
+     <hr>
+
+<div class="planos-container">
+
+    <div id="btnradio1-content" class="plano-tab active">
+        <h1>Mensal</h1>
+        <div class="agenda">
+            <h4>Publicação Formal:</h4> 
+            <p>Lançamento final dos 29 documentos de decisão que compõem o Pacote de Belém.</p>
+        </div>
+        <div class="agenda">
+          <h4>Financiamento Florestal</h4> 
+          <p>Início da mobilização e transferência dos fundos iniciais (mais de US$ 6,7 bilhões) para o Fundo Florestas Tropicais para Sempre (TFFF).</p>
+        </div>
+        <div class="agenda">
+            <h4>Presidência</h4>
+            <p>Início formal da transição da Presidência da COP do Brasil para a Turquia (sede da COP31).</p>
+        </div>
+    </div>
+
+    <div id="btnradio2-content" class="plano-tab">
+        <h1>Planos Trimestrais</h1>
+         <div class="agenda">
+            <h4>Integração das NDCs</h4>
+           <p>Os países que apresentaram NDCs (Contribuições Nacionalmente Determinadas) novas ou atualizadas na COP30 iniciam o processo de integração dessas metas em seus planos de governo, orçamentos e legislação interna.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Submissão de BTRs</h4>
+           <p>Último prazo para a entrega dos Relatórios Bienais de Transparência (BTRs) à UNFCCC. Estes relatórios são vitais, pois fornecem a linha de base de emissões e ações, permitindo que a ONU monitore o progresso das metas pós-COP30.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Arquitetura TFFF</h4>
+           <p>Definição inicial dos critérios de governança do Fundo Florestas Tropicais para Sempre (TFFF) e identificação dos primeiros países elegíveis a receber os recursos mobilizados em Belém.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Operacionalização do BAM</h4>
+           <p>Lançamento oficial dos planos de trabalho do Mecanismo de Ação de Belém (BAM) para a transição justa. Início das consultas com trabalhadores e comunidades afetadas pela descarbonização em países em desenvolvimento.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Lançamento do Acelerador Global</h4>
+           <p>O Acelerador Global de Implementação (iniciativa entre as presidências da COP30 e COP31) inicia suas atividades. O foco é identificar os primeiros 10-15 países prioritários para receber apoio técnico na implementação acelerada de suas NDCs e Planos de Adaptação (PNAs).</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Adaptação Local</h4>
+           <p>Início da alocação de recursos específicos para projetos de adaptação em comunidades locais e povos indígenas (ICL), um dos grandes legados da COP da Amazônia, com foco em resiliência hídrica e alimentar.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Metodologia GGA</h4>
+           <p>Desenvolvimento das metodologias detalhadas e dos protocolos de medição para os novos Indicadores da Meta Global de Adaptação (GGA). Este é um trabalho técnico crucial para que a adaptação possa ser medida e comparada globalmente.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Estrutura de Investimento do TFFF</h4>
+           <p>Finalização do design do Fundo Florestas Tropicais para Sempre como veículo de investimento, incluindo modelos de risco, due diligence e mecanismos de pay-for-performance (pagamento por resultados verificados) para garantir que os recursos recompensem a preservação florestal efetiva.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Diálogo para SBs</h4>
+           <p>Início das reuniões preparatórias e da articulação diplomática para as Reuniões dos Órgãos Subsidiários (SB 64) que acontecerão em junho, onde o progresso desta primeira fase de implementação será revisado.</p>
+        </div>
+
+        
+    </div>
+
+    <div id="btnradio3-content" class="plano-tab">
+        <h1>Planos Semestrais</h1>
+
+       <div class="agenda">
+            <h4>Formalização & Financiamento Imediato</h4>
+           <p>Pacote de Belém: Publicação formal e final dos 29 documentos de decisão aprovados. Fundo TFFF: Início da mobilização e transferência dos US$ 6,7+ bilhões iniciais para o Fundo Florestas Tropicais para Sempre (TFFF).</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Nacionalização de Metas</h4>
+           <p>NDCs: Os países iniciam a integração das novas Contribuições Nacionalmente Determinadas (NDCs) em suas legislações e orçamentos nacionais. Transparência: Prazo final para a submissão dos Relatórios Bienais de Transparência (BTRs) à UNFCCC.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Arranque de Mecanismos</h4>
+           <p>Acelerador Global de Implementação: Lançamento das atividades iniciais para identificar e apoiar países prioritários na implementação das NDCs. BAM: Primeiras reuniões para definir o plano de trabalho anual do Mecanismo de Ação de Belém (BAM) para a transição justa.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Estrutura e Metodologia</h4>
+           <p>Adaptação: Início do desenvolvimento de metodologias detalhadas para medir e aplicar os novos Indicadores da Meta Global de Adaptação (GGA) aprovados na COP30.</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Financiamento & Artigo 6</h4>
+           <p>TFFF: Definição da estrutura de governança final e dos critérios de investimento para o Fundo Florestas Tropicais, passando de um compromisso a um veículo de investimento. Mercado de Carbono: Reuniões técnicas informais para tentar resolver as regras pendentes do Artigo 6 do Acordo de Paris (mecanismos de mercado).</p>
+        </div>
+
+        <div class="agenda">
+            <h4>Preparação Diplomática</h4>
+           <p>Revisão de Fundos: Reuniões preparatórias do Comitê Permanente de Finanças (SCF) e do Fundo Verde para o Clima (GCF) para revisar a arquitetura de financiamento pós-COP30. SB 64: Encontros de negociadores-chefes para finalizar os documentos e posições para as Reuniões dos Órgãos Subsidiários (SB 64) em junho (Bonn), onde o progresso deste semestre será avaliado.</p>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+ <footer>   <!-- Rodapé do site -->
+    <div class="rodape">&copy; 2025 aluna: Maria Alice; Todos os direitos reservados.</div>  <!-- Direitos autorais -->
+
+    
+    <div class="github"> <!-- Link para o GitHub -->
+      <a href="https://github.com/mariaalicegz">
+        <img src="/img/github.png" alt="Descrição da imagem" />
+      </a>
+    </div>
+  </footer>
+
+ <!--Utilizando o "v libras"-->
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper>
+      <div class="vw-plugin-top-wrapper"></div>
+    </div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>
+    new window.VLibras.Widget('https://vlibras.gov.br/app');
+  </script>
+<script src="script.js"></script>
+</body>
+</html>

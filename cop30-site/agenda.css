@@ -1,0 +1,414 @@
+body{
+    background-color: rgb(248, 248, 244);
+    padding-top: 80px; 
+}
+
+header{
+    background-color: rgb(107, 155, 139);
+    max-height: 80px;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 65px;
+    position: fixed; 
+    top: 0;          
+    left: 0;       
+    width: 100%;     
+    z-index: 100;  
+}
+
+/*logo da header*/
+header img{
+    max-width: 80px;
+    margin-left: 8%;
+    border-radius: 5px;
+    margin-top: 1%;
+}
+
+/*texto da header*/
+header h1{
+    font-size: 20px;
+    color: rgb(0, 74, 49);
+}
+
+
+header a {
+    text-decoration: none;
+    color: rgb(231, 226, 224);
+    margin-left: 4%;
+}
+
+/*--------------------------------------------------------------------------------------------------------------*/
+
+section{
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+    padding: 20px; 
+}
+
+.homepage {
+    flex: 1;
+}
+
+.homepage h1{
+    color: rgb(0, 74, 49);
+}
+
+.img_homepage {
+    flex: 1; 
+    text-align: right; 
+}
+
+.img_homepage img {
+    max-width: 80%;
+    height: auto; 
+    display: block; 
+}
+
+
+.btn-group .btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 20px; 
+    transition: all 0.2s ease-in-out; 
+    background-color: rgb(248, 248, 244);
+    border: 2px solid rgb(69, 97, 129);
+    color: #333;
+}
+
+.btn-check:not(:checked) + .btn-outline-primary:hover {
+  background-color: rgb(69, 97, 129); 
+  border-color: rgb(69, 97, 129);      
+  color: white;                    
+}
+
+.btn-check:checked + .btn-outline-primary {
+
+  background-color: rgb(107, 155, 139); 
+  border-color: rgb(107, 155, 139);
+  color: white;
+}
+
+.btn-check:checked + .btn-outline-primary:hover {
+
+  background-color: rgb(85, 124, 111); 
+  border-color: rgb(85, 124, 111);
+  color: white;
+}
+
+
+.btn-group {
+   
+    --bs-btn-group-gap: 10px; 
+    margin-left: 24%;
+    margin-top: 10%;
+}
+
+
+
+h1 {
+    text-align: center;
+    color: rgb(0, 74, 49);
+    margin-top: 20px;
+
+}
+
+h2 {
+    text-align: center;
+    color: rgb(70, 70, 70);
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+
+.planos-container {
+    width: 80%;
+    margin: auto;
+}
+
+.planos-container h1{
+    color: rgb(0, 74, 49);
+    margin: 3%;
+}
+
+
+.agenda {
+    background-color: white;
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 0 0 5px rgba(0,0,0,0.08);
+    font-size: 16px;
+    color: #333;
+}
+
+.agenda h4 {
+    margin-bottom: 6px;
+    color: rgb(40, 70, 110);
+}
+
+.agenda p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+.plano-tab {
+    display: none;
+}
+
+
+.plano-tab.active {
+    display: block; 
+    
+}
+
+footer {
+  background-color: rgb(107, 155, 139);
+  color: rgb(213, 213, 213); 
+  font-size: 20px; 
+  text-align: center; 
+  font-family: 'Comic Neue', cursive; 
+  margin-top: 50px; 
+  padding-top: 20px; 
+  padding-bottom: 20px; 
+  border-radius: 10px; 
+  box-shadow: 0 -5px 10px -5px rgba(48, 76, 96, 0.5); 
+}
+
+
+.github {
+  margin-top: 10px; 
+  margin-bottom: 0;
+}
+
+.github img {
+ width: 100px;
+ max-width: 100%; 
+ height: auto; 
+ display: block; 
+ margin: 0 auto; 
+}
+
+/*MODO NOTURNO0OOO*/
+
+body.modo-noturno{
+    background-color: rgb(26, 28, 28);
+    padding-top: 80px; 
+}
+
+body.modo-noturno header{
+    background-color: rgb(2, 51, 35); 
+    max-height: 80px;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 65px;
+    position: fixed; 
+    top: 0;          
+    left: 0;       
+    width: 100%;     
+    z-index: 100;  
+}
+
+
+header img{
+    max-width: 80px;
+    margin-left: 8%;
+    border-radius: 5px;
+    margin-top: 1%;
+}
+
+body.modo-noturno header h1{
+    font-size: 20px;
+    color: rgb(0, 205, 137);
+}
+
+body.modo-noturno header a {
+    text-decoration: none;
+    color: rgb(231, 226, 224);
+    margin-left: 4%;
+}
+
+/*--------------------------------------------------------------------------------------------------------------*/
+
+section{
+    display: flex; 
+    align-items: center; 
+    gap: 30px; 
+    padding: 20px; 
+}
+
+.homepage {
+    flex: 1;
+}
+
+body.modo-noturno.homepage h1{
+    color: rgb(0, 227, 152);
+}
+
+.img_homepage {
+    flex: 1; 
+    text-align: right; 
+}
+
+.img_homepage img {
+    max-width: 80%;
+    height: auto; 
+    display: block; 
+}
+
+.btn-group .btn {
+    padding: 10px 20px;
+    font-size: 16px;
+    font-weight: 600;
+    border-radius: 20px; 
+    transition: all 0.2s ease-in-out; 
+    background-color: rgb(248, 248, 244);
+    border: 2px solid rgb(69, 97, 129);
+    color: #dcdcdc;
+}
+
+.btn-check:not(:checked) + .btn-outline-primary:hover {
+  background-color: rgb(69, 97, 129); 
+  border-color: rgb(69, 97, 129);     
+  color: white;                       
+}
+
+.btn-check:checked + .btn-outline-primary {
+
+  background-color: rgb(107, 155, 139); 
+  border-color: rgb(107, 155, 139);
+  color: white;
+}
+
+.btn-check:checked + .btn-outline-primary:hover {
+
+  background-color: rgb(85, 124, 111); 
+  border-color: rgb(85, 124, 111);
+  color: white;
+}
+
+.btn-group {
+
+    --bs-btn-group-gap: 10px; 
+    margin-left: 24%;
+    margin-top: 10%;
+}
+
+
+body.modo-noturno h1 {
+    text-align: center;
+    color: rgb(0, 219, 146);
+    margin-top: 20px;
+
+}
+
+body.modo-noturno h2 {
+    text-align: center;
+    color: rgb(239, 239, 239);
+    margin-bottom: 25px;
+    font-size: 20px;
+}
+
+
+.btn-group {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+
+
+.planos-container {
+    width: 80%;
+    margin: auto;
+}
+
+body.modo-noturno .planos-container h1{
+    color: rgb(0, 247, 165);
+    margin: 3%;
+}
+
+
+body.modo-noturno .agenda {
+    background-color: rgb(32, 30, 30);
+    padding: 15px 20px;
+    margin-bottom: 15px;
+    border-radius: 12px;
+    border: 1px solid #dcdcdc;
+    box-shadow: 0 0 5px rgba(0,0,0,0.08);
+    font-size: 16px;
+    color: #333;
+}
+
+body.modo-noturno .agenda h4 {
+    margin-bottom: 6px;
+    color: rgb(165, 201, 249);
+}
+
+.agenda p {
+    margin: 0;
+    line-height: 1.4;
+}
+
+
+.plano-tab {
+    display: none;
+}
+
+
+.plano-tab.active {
+    display: block; 
+  
+}
+
+footer {
+  background-color: rgb(107, 155, 139);
+  color: rgb(213, 213, 213); 
+  font-size: 20px; 
+  text-align: center; 
+  font-family: 'Comic Neue', cursive; 
+  margin-top: 50px; 
+  padding-top: 20px; 
+  padding-bottom: 20px; 
+  border-radius: 10px; 
+  box-shadow: 0 -5px 10px -5px rgba(48, 76, 96, 0.5); 
+}
+
+
+.github {
+  margin-top: 10px; 
+  margin-bottom: 0;
+}
+
+.github img {
+ width: 100px;
+ max-width: 100%; 
+ height: auto; 
+ display: block; 
+ margin: 0 auto; 
+}
+
+body.modo-noturno p{
+    color: white;
+}
+
+body.modo-noturno footer {
+    background-color: #0f2d2a;
+    color: #d6d6d6;
+}
+
+body.modo-noturno .github img {
+    filter: brightness(0.75);
+}

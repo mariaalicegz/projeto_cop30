@@ -1,0 +1,375 @@
+/*união de todos os cards*/
+.cards {
+  background-color: rgb(242, 242, 242);
+    border: 2px solid rgb(145, 187, 175);
+    border-radius: 5px;
+    box-shadow: #186374 0px 3px 8px 0px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 100px;
+    margin-top: 5%;
+    margin-left: 2%;
+    margin-right: 2%;
+    padding: 20px;
+}
+
+.card{
+   background-color: rgb(242, 242, 242);
+    border: 2px solid rgb(145, 187, 175);
+    border-radius: 10px;
+    padding: 15px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    text-align: center;
+    max-height: 280px; 
+    min-height: 280px; 
+    max-width: 220px;
+    min-width: 200px; 
+    transition: ease 0.5s;
+}
+
+
+.card:hover {
+    padding: 15px; 
+    max-height: 290px; 
+    min-height: 290px; 
+    max-width: 230px;
+    transition: ease 0.5s;
+    min-width: 230px; 
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+
+.card img{
+    margin-top: 5%;
+    margin-bottom: 4%;
+    max-width: 60%;
+    height: auto;
+    align-self: center;
+    border-radius: 5px;
+}
+
+/* texto dos cards */
+.card h4{
+    color: rgb(48, 48, 48);
+    font-family: 'Lato', sans-serif;
+}
+
+/* Botão "O que é?" */
+
+.open-modal{
+       background-color: rgb(242, 242, 242);
+    width: 120px;
+    height: 40px;
+    padding: 10px 20px;
+   border: 2px solid rgb(145, 187, 175);
+    border-radius: 5px;
+    box-shadow: #186374 0px 2px 4px 0px;
+    text-transform: uppercase;
+    transition: all .5s ease;
+    display: block;
+    font-size: 12px;
+    margin-top: auto; 
+    margin-left: auto;
+    margin-right: auto; 
+    margin-bottom: 0; 
+    align-self: center; 
+}
+
+
+.open-modal:hover {
+  letter-spacing: 2px;
+  background-color: rgb(99, 150, 187); 
+  color: #2f2f2f;
+  box-shadow: rgb(99, 150, 187) 0px 2px 9px 0px;
+  font-family: 'Comic Neue', cursive;
+}
+
+
+dialog {
+    width: 80%; 
+    max-width: 80%;
+    max-height: 90%;
+    background-image: url(img/fundo1.png);
+}
+
+
+.conjunto_modal{
+     flex-wrap: nowrap;
+    display: flex;
+    align-items: center;
+}
+.conjunto_modal h1{
+    color: #3c4144;
+    font-size: 50px;
+    margin-bottom: 2%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.conjunto_modal p{
+    color: #343a3c;
+    font-size: 21px;
+    margin-bottom: 2%;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+.conjunto_modal li{
+    color: #000000;
+    font-size: 21px;
+    margin-bottom: 2%;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+dialog .close-modal {
+    position:fixed;
+    top: 10px;  
+    right: 10px;
+    margin: 10px; 
+    padding: 10px 15px;
+    background-color: #f44336; 
+    color: rgb(42, 42, 42);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 10; 
+    transition: ease 0.5s;
+    width: 6%;
+    height: 7%;
+    font-size: 20px;
+}
+
+.img_modal img{
+    width: 500px;
+    border-radius: 5px;
+}
+
+body.modo-noturno dialog .close-modal:hover {
+    position:fixed;
+    top: 10px;  
+    right: 10px;
+    margin: 10px; 
+    padding: 10px 15px;
+    background-color: #1b1c1b; 
+    color: rgb(19, 19, 19);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 10; 
+    letter-spacing: 1.5px;
+    transition: ease 0.5s;
+}
+
+
+dialog::backdrop {
+    background-color: rgba(14, 27, 43, 0.6); 
+    transition: background-color 0.3s ease-in-out;
+}
+
+.homepage {
+    text-align: center;
+}
+
+.homepage img{
+    width: 40%;
+    border-radius: 5px;
+}
+
+/*modo noturno*/
+
+body.modo-noturno .cards {
+  background-color: rgb(0, 0, 0);
+    border: 2px solid rgb(145, 187, 175);
+    border-radius: 5px;
+    box-shadow: #68b9cb 0px 3px 8px 0px;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap; 
+    align-items: flex-start;
+    justify-content: center;
+    gap: 40px;
+    margin-bottom: 100px;
+    margin-top: 5%;
+    margin-left: 2%;
+    margin-right: 2%;
+    padding: 20px;
+}
+
+
+body.modo-noturno .card{
+   background-color: rgb(23, 23, 23);
+    border: 2px solid rgb(145, 187, 175);
+    border-radius: 10px;
+    padding: 15px; 
+    display: flex;
+    flex-direction: column; 
+    justify-content: space-between; 
+    text-align: center;
+    max-height: 280px; 
+    min-height: 280px; 
+    max-width: 220px;
+    min-width: 200px; 
+    transition: ease 0.5s;
+}
+
+
+.card:hover {
+    padding: 15px; 
+    max-height: 290px; 
+    min-height: 290px; 
+    max-width: 230px;
+    transition: ease 0.5s;
+    min-width: 230px; 
+    cursor: pointer;
+    letter-spacing: 0.5px;
+}
+
+
+.card img{
+    margin-top: 5%;
+    margin-bottom: 4%;
+    max-width: 60%;
+    height: auto;
+    align-self: center;
+    border-radius: 5px;
+}
+
+body.modo-noturno .card h4{
+    color: rgb(255, 255, 255);
+    font-family: 'Lato', sans-serif;
+}
+
+
+
+ body.modo-noturno .open-modal{
+       background-color: rgb(22, 22, 22);
+    width: 120px;
+    height: 40px;
+    padding: 10px 20px;
+   border: 2px solid rgb(145, 187, 175);
+    border-radius: 5px;
+    box-shadow: #186374 0px 2px 4px 0px;
+    text-transform: uppercase;
+    transition: all .5s ease;
+    display: block;
+    font-size: 12px;
+    margin-top: auto; 
+    margin-left: auto;
+    margin-right: auto; 
+    margin-bottom: 0; 
+    align-self: center; 
+}
+
+
+body.modo-noturno .open-modal:hover {
+  letter-spacing: 2px;
+  background-color: rgb(43, 60, 72); 
+  color: #f0f0f0;
+  box-shadow: rgb(99, 150, 187) 0px 2px 9px 0px;
+  font-family: 'Comic Neue', cursive;
+}
+
+
+
+
+dialog {
+    width: 80%; 
+    max-width: 80%;
+    max-height: 90%;
+    background-image: url(img/fundo1.png);
+}
+
+
+.conjunto_modal{
+     flex-wrap: nowrap;
+    display: flex;
+    align-items: center;
+}
+
+body.modo-noturno .conjunto_modal h1{
+    color: #f8f8f8;
+    font-size: 50px;
+    margin-bottom: 2%;
+    font-family: 'Montserrat', sans-serif;
+}
+
+body.modo-noturno .conjunto_modal p{
+    color: #343a3c;
+    font-size: 21px;
+    margin-bottom: 2%;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+ body.modo-noturno .conjunto_modal li{
+    color: #ffffff;
+    font-size: 21px;
+    margin-bottom: 2%;
+    font-family: 'Nunito Sans', sans-serif;
+}
+
+dialog .close-modal {
+    position:fixed;
+    top: 10px;  
+    right: 10px;
+    margin: 10px; 
+    padding: 10px 15px;
+    background-color: #f44336; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 10; 
+    transition: ease 0.5s;
+    width: 6%;
+    height: 7%;
+    font-size: 20px;
+}
+
+dialog .close-modal:hover {
+    position:fixed;
+    top: 10px;  
+    right: 10px;
+    margin: 10px; 
+    padding: 10px 15px;
+    background-color: #15582f; 
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    z-index: 10; 
+    letter-spacing: 1.5px;
+    transition: ease 0.5s;
+}
+
+/*fundo do dialog*/
+dialog::backdrop {
+    background-color: rgba(14, 27, 43, 0.6); 
+    transition: background-color 0.3s ease-in-out;
+}
+
+.homepage {
+    text-align: center;
+}
+
+.homepage img{
+    width: 40%;
+    border-radius: 5px;
+}
+
+body.modo-noturno h5{
+    color: white;
+}
+
+body.modo-noturno footer {
+    background-color: #0f2d2a;
+    color: #d6d6d6;
+}
+
+body.modo-noturno .github img {
+    filter: brightness(0.75);
+}

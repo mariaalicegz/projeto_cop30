@@ -1,0 +1,211 @@
+body{
+    background-color: rgb(248, 248, 244);
+    padding-top: 100px; 
+    font-family: Arial, Helvetica, sans-serif;
+    color: #333;
+}
+
+
+
+header{
+    background-color:rgb(107, 155, 139); 
+    max-height: 80px;
+    display: flex;
+    align-items: center;
+    flex-wrap: nowrap;
+    gap: 65px;
+    position: fixed; 
+    top: 0;          
+    left: 0;       
+    width: 100%;     
+    z-index: 100;  
+}
+
+header img{
+    max-width: 80px;
+    margin-left: 8%;
+    border-radius: 5px;
+    margin-top: 1%;
+}
+
+header h1{
+    font-size: 20px;
+}
+
+header a {
+    text-decoration: none;
+    color: rgb(231, 226, 224);
+    margin-left: 4%;
+}
+
+
+h1{
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 20px;
+    color: rgb(0, 74, 49);
+}
+
+p{
+    text-align: center;
+    max-width: 900px;
+    margin: 0 auto 25px auto;
+    line-height: 1.6;
+}
+
+.sections{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    padding: 10px;
+}
+
+section{
+    background-color: #fff;
+    border: 2px solid rgb(69, 97, 129);
+    border-radius: 12px;
+    width: 45%;
+    padding: 20px 25px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.2s ease;
+}
+
+
+section:hover{
+    transform: scale(1.01);
+    box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+section h2{
+    text-align: center;
+    font-size: 24px;
+    margin-bottom: 10px;
+    color: #2b4f63;
+}
+
+section h3{
+    text-align: center;
+    font-size: 16px;
+    font-weight: 500;
+    color: #44667a;
+    margin-bottom: 20px;
+}
+
+section h4{
+    margin: 15px 0 8px 0;
+    font-size: 18px;
+    color: #2d4a63;
+}
+
+
+section p{
+    margin: 10px 0 15px 0;
+    line-height: 1.5;
+}
+
+section li{
+    margin-left: 18px;
+    margin-bottom: 10px;
+    line-height: 1.4;
+}
+
+footer {
+  background-color:  rgb(107, 155, 139);
+  color: rgb(213, 213, 213); 
+  font-size: 20px; 
+  text-align: center; 
+  font-family: 'Comic Neue', cursive; 
+  margin-top: 50px; 
+  padding-top: 20px; 
+  padding-bottom: 20px; 
+  border-radius: 10px; 
+  box-shadow: 0 -5px 10px -5px rgba(48, 76, 96, 0.5); 
+}
+
+
+
+.github {
+  margin-top: 10px; 
+  margin-bottom: 0;
+}
+
+.github img {
+ width: 100px;
+ max-width: 100%; 
+ height: auto; 
+ display: block; 
+ margin: 0 auto; 
+}
+
+
+
+body.modo-noturno {
+    background-color: #1b1b1b;
+    color: #e2e2e2;
+}
+
+
+body.modo-noturno header {
+    background-color: #0f2d2a;
+}
+
+body.modo-noturno header img {
+    filter: brightness(0.8);
+}
+
+body.modo-noturno header h1,
+body.modo-noturno header a {
+    color: #e8e8e8;
+}
+
+
+body.modo-noturno h1 {
+    color: #9ddfc4;
+}
+
+body.modo-noturno p {
+    color: #d6d6d6;
+}
+
+
+
+body.modo-noturno section {
+    background-color: #262626;
+    border: 2px solid #4d6c82;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+}
+
+body.modo-noturno section:hover {
+    box-shadow: 0 6px 14px rgba(0,0,0,0.7);
+}
+
+body.modo-noturno section h2 {
+    color: #a3dfff;
+}
+
+body.modo-noturno section h3 {
+    color: #82bcd8;
+}
+
+body.modo-noturno section h4 {
+    color: #9bc9e8;
+}
+
+body.modo-noturno section p {
+    color: #dcdcdc;
+}
+
+body.modo-noturno section li {
+    color: #d3d3d3;
+}
+
+
+body.modo-noturno footer {
+    background-color: #0f2d2a;
+    color: #d6d6d6;
+}
+
+body.modo-noturno .github img {
+    filter: brightness(0.75);
+}
